@@ -3,11 +3,11 @@
 [ext_resource type="Script" uid="uid://dsm5jsfnx6nlv" path="res://spikes.gd" id="1_s0g1x"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nrdsm"]
-size = Vector2(40, 39.5)
+size = Vector2(34, 33)
 
 [node name="Spikes" type="Area2D" unique_id=804794927]
 script = ExtResource("1_s0g1x")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1640175296]
-position = Vector2(0, 12.25)
+position = Vector2(-3, 15.5)
 shape = SubResource("RectangleShape2D_nrdsm")
