@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cxtxs187gbq28"]
+
+[ext_resource type="Script" uid="uid://d3nrcua8i17hv" path="res://checkpoint.gd" id="1_luqgl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_njsvn"]
+size = Vector2(40, 60)
+
+[node name="Checkpoint" type="Area2D" unique_id=2014221294]
+script = ExtResource("1_luqgl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1819984133]
+shape = SubResource("RectangleShape2D_njsvn")
